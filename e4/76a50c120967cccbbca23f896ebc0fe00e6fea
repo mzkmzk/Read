@@ -1,0 +1,20 @@
+SUMMARY.md
+  h_88aaedcd7ee61e 86-87
+tui_jian/ji_qi_xue_xi_xun_lian_mi_ji.md
+  h_88aaedcd7ee61e 1-26
+tui_jian/shen_du_xue_xi_tui_jian_xi_tong.md
+  h_88aaedcd7ee61e 1-5
+tui_jian/ji_qi_xue_xi_xi_tong_she_ji.md
+  h_88aaedcd7ee61e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e476a50c120967cccbbca23f896ebc0fe00e6fea",
+  "prompts": {},
+  "humans": {
+    "h_88aaedcd7ee61e": {
+      "author": "maizhikun <maizhikun@xunlei.com>"
+    }
+  }
+}
