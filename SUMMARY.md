@@ -83,6 +83,8 @@
 * [推荐](tui_jian.md)
   * [推荐系统实践](tui_jian/tui_jian_xi_tong_shi_jian.md)
   * [机器学习系统设计](tui_jian/ji_qi_xue_xi_xi_tong_she_ji.md)
+  * [机器学习训练秘籍](tui_jian/ji_qi_xue_xi_xun_lian_mi_ji.md)
+  * [深度学习推荐系统](tui_jian/shen_du_xue_xi_tui_jian_xi_tong.md)
 * [Utils](utils.md)
   * [Pro\_Git](progit.md)
   * [重构改善既有代码的设计](zhong_gou_gai_shan_ji_you_dai_ma_de_she_ji.md)
